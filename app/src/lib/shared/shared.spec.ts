@@ -156,5 +156,9 @@ describe('links', () => {
 		expect(passageUrl({ book: 'JHN', name: 'John', chapter: 3 }, { app: 'blueletterbible', translation: 'NASB' })).toBe(
 			'https://www.blueletterbible.org/search/preSearch.cfm?Criteria=John+3&t=NASB20'
 		);
+		expect(passageUrl(ref, { app: 'logos' })).toBe('https://ref.ly/Psalm%20119%3A1-32;esv');
+		expect(passageUrl({ book: 'JHN', name: 'John', chapter: 3 }, { app: 'logos', translation: 'NASB' })).toBe(
+			'https://ref.ly/John%203;nasb2020'
+		);
 	});
 });
