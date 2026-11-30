@@ -24,7 +24,8 @@
 		{ value: 'esv', label: 'ESV.org' },
 		{ value: 'lsb', label: 'LSB (read.lsbible.org)' },
 		{ value: 'biblegateway', label: 'Bible Gateway' },
-		{ value: 'blueletterbible', label: 'Blue Letter Bible' }
+		{ value: 'blueletterbible', label: 'Blue Letter Bible' },
+		{ value: 'logos', label: 'Logos (Faithlife)' }
 	];
 	const themes: { value: Theme; label: string }[] = [
 		{ value: 'system', label: 'Match this device' },
