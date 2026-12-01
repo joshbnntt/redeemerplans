@@ -3,9 +3,11 @@ import { load, save } from './storage.ts';
 import type { ReadingApp, Translation } from '#lib/shared/links.js';
 
 export type Theme = 'system' | 'light' | 'dark';
-type Prefs = { translation: Translation; app: ReadingApp; theme: Theme };
+/** Whether progress counts the reading days so far or every day in the plan. */
+export type ProgressView = 'soFar' | 'whole';
+type Prefs = { translation: Translation; app: ReadingApp; theme: Theme; progressView: ProgressView };
 
-const defaults: Prefs = { translation: 'ESV', app: 'youversion', theme: 'system' };
+const defaults: Prefs = { translation: 'ESV', app: 'youversion', theme: 'system', progressView: 'soFar' };
 
 export const prefs = $state<Prefs>({ ...defaults });
 

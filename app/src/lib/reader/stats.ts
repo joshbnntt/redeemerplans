@@ -56,6 +56,13 @@ export function planProgress(plan: PlanV2, read: ReadonlySet<number>, today: str
 	return { due: due.length, done, percent: due.length ? Math.round((done / due.length) * 100) : 0 };
 }
 
+/** Every reading day in the plan, and how many of them are read. */
+export function wholePlanProgress(plan: PlanV2, read: ReadonlySet<number>) {
+	const days = plan.schedule.filter(isReadingDay);
+	const done = days.filter((d) => read.has(d.n)).length;
+	return { total: days.length, done, percent: days.length ? Math.round((done / days.length) * 100) : 0 };
+}
+
 /** Unread reading days from the last `days` days (not counting today), oldest first. */
 export function catchUp(plan: PlanV2, read: ReadonlySet<number>, today: string, days = 7): Day[] {
 	const from = addDays(today, -days);

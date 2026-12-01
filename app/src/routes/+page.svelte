@@ -11,7 +11,7 @@
 	import { prefs } from '#lib/reader/prefs.svelte.ts';
 	import { hasProgress, progress, readIn } from '#lib/reader/progress.svelte.ts';
 	import { loadPlan } from '#lib/reader/plans.svelte.ts';
-	import { catchUp, currentStreak, planProgress } from '#lib/reader/stats.ts';
+	import { catchUp, currentStreak, planProgress, wholePlanProgress } from '#lib/reader/stats.ts';
 	import { localISODate, longDate, nextPlan, planForDate, withDates, type PlanV2 } from '#lib/today.ts';
 	import type { PageProps } from './$types';
 
@@ -40,7 +40,8 @@
 	const read = $derived(plan ? readIn(plan.id) : new Set<number>());
 	const missed = $derived(plan ? catchUp(plan, read, today) : []);
 	const streak = $derived(plan ? currentStreak(plan, read, today) : 0);
-	const pct = $derived(plan ? planProgress(plan, read, today) : null);
+	const wholeView = $derived(prefs.progressView === 'whole');
+	const pct = $derived(plan ? (wholeView ? wholePlanProgress(plan, read) : planProgress(plan, read, today)) : null);
 	const shortDay = (iso: string) =>
 		new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
@@ -149,7 +150,7 @@
 				</a>
 				<a class="tile" href="/progress/">
 					<span class="big">{pct?.percent ?? 0}%</span>
-					<span class="muted">of the plan so far</span>
+					<span class="muted">{wholeView ? 'of the whole plan' : 'of the plan so far'}</span>
 				</a>
 			</div>
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bestStreak, bookProgress, catchUp, currentStreak, dayStatus, planProgress, yearGrid, fromStored, toStored } from './stats.ts';
+import { bestStreak, bookProgress, catchUp, currentStreak, dayStatus, planProgress, wholePlanProgress, yearGrid, fromStored, toStored } from './stats.ts';
 import { addDays, type PlanV2 } from '#lib/today.ts';
 
 // Sun Nov 15 2026 … Sat Nov 28: Sundays are Lord's Days.
@@ -55,6 +55,12 @@ describe('reading stats', () => {
 		const r = read('2026-11-16', '2026-11-18');
 		expect(planProgress(plan, r, '2026-11-19')).toEqual({ due: 4, done: 2, percent: 50 });
 		expect(catchUp(plan, r, '2026-11-19').map((d) => d.date)).toEqual(['2026-11-17']);
+	});
+
+	it('works out progress through the whole plan', () => {
+		const days = plan.schedule.filter((d) => d.type === 'reading').length;
+		const p = wholePlanProgress(plan, read('2026-11-16', '2026-11-18'));
+		expect(p).toEqual({ total: days, done: 2, percent: Math.round((2 / days) * 100) });
 	});
 
 	it('counts chapters per book', () => {
