@@ -5,7 +5,8 @@
 	import { shownPlan } from '#lib/reader/chosen.svelte.ts';
 	import { loadIndex, loadPlan } from '#lib/reader/plans.svelte.ts';
 	import PlanPicker from '#lib/components/PlanPicker.svelte';
-	import { bestStreak, bookProgress, currentStreak, planProgress, yearGrid } from '#lib/reader/stats.ts';
+	import { bestStreak, bookProgress, currentStreak, planProgress, wholePlanProgress, yearGrid } from '#lib/reader/stats.ts';
+	import { prefs } from '#lib/reader/prefs.svelte.ts';
 	import { localISODate, withDates, type PlanSummary, type PlanV2 } from '#lib/today.ts';
 
 	let today = $state('');
@@ -43,7 +44,13 @@
 	const read = $derived(plan ? readIn(plan.id) : new Set<number>());
 	// Dates read in any dated plan, on each plan's own schedule.
 	const dates = $derived(readDates(index, startOf));
-	const pct = $derived(plan ? planProgress(plan, read, today) : null);
+	const soFar = $derived(plan ? planProgress(plan, read, today) : null);
+	const whole = $derived(plan ? wholePlanProgress(plan, read) : null);
+	const pct = $derived(
+		prefs.progressView === 'whole' && whole
+			? { ...whole, label: `${whole.done} of ${whole.total} reading days in the whole plan`, aria: 'of the whole plan is read' }
+			: soFar && { ...soFar, label: `${soFar.done} of ${soFar.due} reading days so far`, aria: 'of the reading days so far are read' }
+	);
 	const streak = $derived(plan ? currentStreak(plan, read, today) : 0);
 	const best = $derived(plan ? bestStreak(plan, read, today) : 0);
 	const todayN = $derived(plan?.schedule.find((d) => d.date === today)?.n ?? Infinity);
@@ -80,9 +87,13 @@
 		<section class="card">
 			<div class="row">
 				<h2>{plan.title}</h2>
+				<div class="seg" role="group" aria-label="Count progress against">
+					<button type="button" aria-pressed={prefs.progressView !== 'whole'} onclick={() => (prefs.progressView = 'soFar')}>So far</button>
+					<button type="button" aria-pressed={prefs.progressView === 'whole'} onclick={() => (prefs.progressView = 'whole')}>Whole plan</button>
+				</div>
 			</div>
-			<p class="pct"><strong>{pct.percent}%</strong> <span class="muted">{pct.done} of {pct.due} reading days so far</span></p>
-			<div class="bar" role="img" aria-label="{pct.percent} percent of the reading days so far are read"><span style:width="{pct.percent}%"></span></div>
+			<p class="pct"><strong>{pct.percent}%</strong> <span class="muted">{pct.label}</span></p>
+			<div class="bar" role="img" aria-label="{pct.percent} percent {pct.aria}"><span style:width="{pct.percent}%"></span></div>
 		</section>
 
 		<div class="tiles">
@@ -159,6 +170,29 @@
 		justify-content: space-between;
 		align-items: baseline;
 		gap: 8px;
+	}
+	.seg {
+		display: inline-flex;
+		flex-shrink: 0;
+		background: var(--surface-muted);
+		border-radius: 999px;
+		padding: 2px;
+	}
+	.seg button {
+		border: 0;
+		background: transparent;
+		color: var(--muted);
+		font: inherit;
+		font-size: 12px;
+		padding: 4px 10px;
+		border-radius: 999px;
+		cursor: pointer;
+	}
+	.seg button[aria-pressed='true'] {
+		background: var(--surface);
+		color: var(--ink);
+		font-weight: 600;
+		box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
 	}
 	.pct {
 		margin: 10px 0;
