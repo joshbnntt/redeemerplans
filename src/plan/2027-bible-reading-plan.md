@@ -1,0 +1,369 @@
+---
+title: 2027 Bible Reading Plan
+start: 01-04-2027
+current: false
+plan:
+  - day: Proverbs 1, Psalm 90
+  - day: Ruth 1, Ruth 2
+  - day: Ruth 3, Ruth 4
+  - day: Galatians 1, Galatians 2
+  - day: Galatians 3, Galatians 4
+  - day: Galatians 5, Galatians 6
+  - day: Lord's Day
+  - day: 1 Samuel 1, 1 Samuel 2
+  - day: 1 Samuel 3, 1 Samuel 4
+  - day: 1 Samuel 5, 1 Samuel 6, Psalm 92
+  - day: 1 Samuel 7, 1 Samuel 8, Psalm 84
+  - day: Proverbs 2, 1 Samuel 9
+  - day: Proverbs 3, 1 Samuel 10
+  - day: Lord's Day
+  - day: 1 Samuel 11, 1 Samuel 12
+  - day: Proverbs 4, 1 Samuel 13
+  - day: 1 Samuel 14, Psalm 100
+  - day: 1 Samuel 15, 1 Samuel 16
+  - day: 1 Samuel 17
+  - day: Psalm 55, 1 Samuel 18
+  - day: Lord's Day
+  - day: 1 Samuel 19, Psalm 59
+  - day: 1 Samuel 20
+  - day: 1 Samuel 21, 1 Samuel 22, Psalm 52
+  - day: 1 Samuel 23, Psalm 54
+  - day: Proverbs 5, 1 Samuel 24, Psalm 57
+  - day: 1 Samuel 25
+  - day: Lord's Day
+  - day: Proverbs 6, 1 Samuel 26
+  - day: John 1, 1 Samuel 27
+  - day: John 2, 1 Samuel 28
+  - day: John 3, 1 Samuel 29
+  - day: 1 Samuel 30, Psalm 94
+  - day: John 4, 1 Samuel 31
+  - day: Lord's Day
+  - day: John 5
+  - day: John 6
+  - day: John 7
+  - day: John 8
+  - day: John 9, John 10
+  - day: John 11
+  - day: Lord's Day
+  - day: John 12
+  - day: John 13, John 14
+  - day: John 15, John 16
+  - day: John 17, John 18
+  - day: John 19, Psalm 88
+  - day: John 20, John 21
+  - day: Lord's Day
+  - day: 2 Timothy 1, 2 Samuel 1
+  - day: 2 Timothy 2, 2 Samuel 2
+  - day: 2 Timothy 3, 2 Samuel 3
+  - day: 2 Timothy 4, 2 Samuel 4
+  - day: 2 Samuel 5, 2 Samuel 6
+  - day: 2 Samuel 7, Psalm 61
+  - day: Lord's Day
+  - day: Philippians 1, 2 Samuel 8, Psalm 60
+  - day: Philippians 2, 2 Samuel 9
+  - day: Philippians 3, 2 Samuel 10
+  - day: Philippians 4, 2 Samuel 11
+  - day: 2 Samuel 12, Psalm 51
+  - day: Psalm 86, 2 Samuel 13
+  - day: Lord's Day
+  - day: Hebrews 1, 2 Samuel 14
+  - day: Hebrews 2, 2 Samuel 15, Psalm 63
+  - day: Hebrews 3, 2 Samuel 16
+  - day: Hebrews 4, Hebrews 5, 2 Samuel 17
+  - day: Hebrews 6, 2 Samuel 18
+  - day: Hebrews 7, Psalm 110, Proverbs 7
+  - day: Lord's Day
+  - day: Hebrews 8, 2 Samuel 19
+  - day: Hebrews 9, 2 Samuel 20
+  - day: Hebrews 10, 2 Samuel 21
+  - day: Hebrews 11, 2 Samuel 22
+  - day: Hebrews 12, 2 Samuel 23
+  - day: Hebrews 13, 2 Samuel 24
+  - day: Lord's Day
+  - day: 1 Corinthians 1
+  - day: 1 Corinthians 2, 1 Corinthians 3
+  - day: 1 Corinthians 4, 1 Corinthians 5
+  - day: 1 Corinthians 6, 1 Corinthians 7
+  - day: 1 Corinthians 8, 1 Corinthians 9
+  - day: 1 Corinthians 10
+  - day: Lord's Day
+  - day: 1 Corinthians 11, 1 Corinthians 12
+  - day: 1 Corinthians 13, 1 Corinthians 14
+  - day: 1 Corinthians 15
+  - day: 1 Corinthians 16, Proverbs 8
+  - day: Matthew 1, 1 Kings 1
+  - day: Matthew 2, 1 Kings 2
+  - day: Lord's Day
+  - day: Matthew 3, 1 Kings 3
+  - day: Matthew 4, 1 Kings 4
+  - day: Matthew 5, 1 Kings 5
+  - day: Matthew 6, 1 Kings 6
+  - day: Matthew 7, 1 Kings 7
+  - day: Matthew 8, Psalm 73
+  - day: Lord's Day
+  - day: 1 Kings 8
+  - day: Matthew 9, 1 Kings 9
+  - day: Matthew 10, 1 Kings 10
+  - day: Matthew 11, 1 Kings 11
+  - day: Matthew 12, 1 Kings 12
+  - day: Matthew 13
+  - day: Lord's Day
+  - day: Matthew 14, 1 Kings 13
+  - day: Matthew 15, 1 Kings 14
+  - day: Matthew 16, 1 Kings 15
+  - day: Matthew 17, 1 Kings 16
+  - day: Matthew 18, 1 Kings 17
+  - day: Psalm 89, Proverbs 9
+  - day: Lord's Day
+  - day: 1 Kings 18, 1 Kings 19
+  - day: Matthew 19, 1 Kings 20
+  - day: Matthew 20, 1 Kings 21
+  - day: Psalm 62, 1 Kings 22
+  - day: Matthew 21
+  - day: Matthew 22
+  - day: Lord's Day
+  - day: Matthew 23
+  - day: Matthew 24
+  - day: Matthew 25, Psalm 56
+  - day: Matthew 26
+  - day: Matthew 27, Matthew 28
+  - day: Proverbs 10, Psalm 64
+  - day: Lord's Day
+  - day: 1 Thessalonians 1, 2 Kings 1
+  - day: 1 Thessalonians 2, 2 Kings 2
+  - day: 1 Thessalonians 3, 2 Kings 3
+  - day: 1 Thessalonians 4, 2 Kings 4
+  - day: 1 Thessalonians 5, 2 Kings 5
+  - day: Proverbs 11, 2 Kings 6
+  - day: Lord's Day
+  - day: 1 Peter 1, 2 Kings 7
+  - day: 1 Peter 2, 2 Kings 8
+  - day: 1 Peter 3, 2 Kings 9
+  - day: 1 Peter 4, 2 Kings 10
+  - day: 1 Peter 5, 2 Kings 11, Psalm 66
+  - day: Proverbs 12, 2 Kings 12
+  - day: Lord's Day
+  - day: Proverbs 13, 2 Kings 13
+  - day: Philemon 1, 2 Kings 14
+  - day: Psalm 67, 2 Kings 15
+  - day: Proverbs 14, 2 Kings 16
+  - day: 2 Kings 17
+  - day: Psalm 68, Proverbs 15
+  - day: Lord's Day
+  - day: 2 Kings 18, Psalm 70
+  - day: 2 Kings 19, 2 Kings 20
+  - day: 2 Kings 21, 2 Kings 22
+  - day: 2 Kings 23
+  - day: Proverbs 16, 2 Kings 24
+  - day: 3 John 1, 2 Kings 25
+  - day: Lord's Day
+  - day: 1 Timothy 1, Proverbs 17
+  - day: 1 Timothy 2, Joel 1
+  - day: 1 Timothy 3, Joel 2
+  - day: 1 Timothy 4, Joel 3
+  - day: 1 Timothy 5
+  - day: 1 Timothy 6
+  - day: Lord's Day
+  - day: Revelation 1, Psalm 69
+  - day: Revelation 2
+  - day: Revelation 3
+  - day: Revelation 4, Revelation 5, Psalm 95
+  - day: Revelation 6, Jeremiah 1, Proverbs 18
+  - day: Revelation 7, Jeremiah 2
+  - day: Lord's Day
+  - day: Revelation 8, Jeremiah 3
+  - day: Revelation 9, Jeremiah 4
+  - day: Revelation 10, Jeremiah 5
+  - day: Revelation 11, Jeremiah 6
+  - day: Psalm 77, Jeremiah 7
+  - day: Proverbs 19, Jeremiah 8
+  - day: Lord's Day
+  - day: Revelation 12, Jeremiah 9
+  - day: Revelation 13, Jeremiah 10, Psalm 91
+  - day: Revelation 14, Jeremiah 11
+  - day: Revelation 15, Revelation 16, Jeremiah 12
+  - day: Revelation 17, Jeremiah 13
+  - day: Proverbs 20, Jeremiah 14
+  - day: Lord's Day
+  - day: Revelation 18, Jeremiah 15
+  - day: Revelation 19, Jeremiah 16
+  - day: Revelation 20, Jeremiah 17
+  - day: Revelation 21, Jeremiah 18
+  - day: Revelation 22, Jeremiah 19
+  - day: Proverbs 21, Psalm 75, Jeremiah 20
+  - day: Lord's Day
+  - day: James 1, Jeremiah 21
+  - day: James 2, Jeremiah 22
+  - day: James 3, Jeremiah 23, Jeremiah 24
+  - day: James 4, Jeremiah 25
+  - day: James 5, Jeremiah 26
+  - day: Psalm 76, Jeremiah 27
+  - day: Lord's Day
+  - day: 2 Thessalonians 1, Jeremiah 28
+  - day: 2 Thessalonians 2, Jeremiah 29
+  - day: 2 Thessalonians 3, Jeremiah 30
+  - day: Jeremiah 31
+  - day: Psalm 82, Jeremiah 32
+  - day: Jeremiah 33
+  - day: Lord's Day
+  - day: 2 Corinthians 1, Jeremiah 34
+  - day: 2 Corinthians 2, Jeremiah 35
+  - day: 2 Corinthians 3, Jeremiah 36
+  - day: 2 Corinthians 4, Jeremiah 37, Psalm 53
+  - day: 2 Corinthians 5, Jeremiah 38
+  - day: 2 Corinthians 6, Jeremiah 39, Proverbs 22
+  - day: Lord's Day
+  - day: 2 Corinthians 7, Jeremiah 40
+  - day: 2 Corinthians 8, Jeremiah 41
+  - day: 2 Corinthians 9, Jeremiah 42
+  - day: 2 Corinthians 10, Jeremiah 43
+  - day: 2 Corinthians 11, Jeremiah 44
+  - day: 2 Corinthians 12, 2 Corinthians 13, Jeremiah 45
+  - day: Lord's Day
+  - day: Proverbs 23, Jeremiah 46
+  - day: 2 John 1, Jeremiah 47, Jeremiah 48
+  - day: Psalm 93, Jeremiah 49
+  - day: Jeremiah 50
+  - day: Jeremiah 51
+  - day: Psalm 87, Jeremiah 52
+  - day: Lord's Day
+  - day: 1 John 1, Proverbs 24
+  - day: 1 John 2
+  - day: 1 John 3
+  - day: 1 John 4, Psalm 58
+  - day: 1 John 5
+  - day: Jonah 1, Jonah 2, Jonah 3, Jonah 4
+  - day: Lord's Day
+  - day: Luke 1
+  - day: Luke 2
+  - day: Luke 3, Psalm 72
+  - day: Luke 4
+  - day: Luke 5, Proverbs 25
+  - day: Luke 6
+  - day: Lord's Day
+  - day: Luke 7
+  - day: Luke 8
+  - day: Luke 9
+  - day: Luke 10, Psalm 79
+  - day: Luke 11
+  - day: Luke 12
+  - day: Lord's Day
+  - day: Luke 13, Isaiah 1
+  - day: Luke 14, Isaiah 2
+  - day: Luke 15, Isaiah 3
+  - day: Luke 16, Isaiah 4, Proverbs 26
+  - day: Luke 17, Isaiah 5
+  - day: Luke 18, Psalm 71
+  - day: Lord's Day
+  - day: Luke 19, Isaiah 6
+  - day: Luke 20, Isaiah 7
+  - day: Luke 21, Isaiah 8
+  - day: Luke 22
+  - day: Luke 23
+  - day: Luke 24, Psalm 98
+  - day: Lord's Day
+  - day: Acts 1, Isaiah 9
+  - day: Acts 2
+  - day: Acts 3, Isaiah 10
+  - day: Acts 4, Isaiah 11
+  - day: Acts 5, Isaiah 12
+  - day: Acts 6, Isaiah 13, Isaiah 14
+  - day: Lord's Day
+  - day: Acts 7, Isaiah 15
+  - day: Acts 8, Isaiah 16
+  - day: Acts 9, Isaiah 17
+  - day: Acts 10, Isaiah 18
+  - day: Acts 11, Isaiah 19
+  - day: Acts 12, Isaiah 20, Proverbs 27
+  - day: Lord's Day
+  - day: Acts 13, Isaiah 21
+  - day: Acts 14, Isaiah 22
+  - day: Acts 15, Isaiah 23
+  - day: Acts 16, Isaiah 24
+  - day: Acts 17, Isaiah 25
+  - day: Acts 18, Isaiah 26
+  - day: Lord's Day
+  - day: Acts 19, Isaiah 27
+  - day: Acts 20, Isaiah 28
+  - day: Acts 21, Isaiah 29
+  - day: Acts 22, Isaiah 30
+  - day: Acts 23, Isaiah 31
+  - day: Acts 24, Isaiah 32, Psalm 99
+  - day: Lord's Day
+  - day: Acts 25, Isaiah 33
+  - day: Acts 26, Isaiah 34
+  - day: Acts 27, Isaiah 35
+  - day: Acts 28, Isaiah 36
+  - day: Psalm 85, Isaiah 37
+  - day: Isaiah 38, Isaiah 39
+  - day: Lord's Day
+  - day: 2 Peter 1, Isaiah 40
+  - day: 2 Peter 2, Isaiah 41
+  - day: 2 Peter 3, Isaiah 42
+  - day: Psalm 74, Isaiah 43
+  - day: Isaiah 44
+  - day: Isaiah 45
+  - day: Lord's Day
+  - day: Proverbs 28, Isaiah 46, Isaiah 47
+  - day: Isaiah 48, Isaiah 49
+  - day: Isaiah 50, Isaiah 51
+  - day: Isaiah 52, Isaiah 53
+  - day: Isaiah 54, Isaiah 55, Isaiah 56
+  - day: Psalm 80, Isaiah 57
+  - day: Lord's Day
+  - day: Jude 1, Isaiah 58
+  - day: Proverbs 29, Isaiah 59
+  - day: Colossians 1, Isaiah 60
+  - day: Colossians 2, Isaiah 61
+  - day: Colossians 3, Isaiah 62
+  - day: Colossians 4, Psalm 65
+  - day: Lord's Day
+  - day: Ephesians 1, Isaiah 63
+  - day: Ephesians 2, Isaiah 64
+  - day: Ephesians 3, Isaiah 65
+  - day: Ephesians 4, Isaiah 66
+  - day: Ephesians 5, Psalm 81
+  - day: Ephesians 6
+  - day: Lord's Day
+  - day: Titus 1, Psalm 83
+  - day: Titus 2, Titus 3
+  - day: Mark 1
+  - day: Mark 2
+  - day: Mark 3
+  - day: Mark 4
+  - day: Lord's Day
+  - day: Mark 5
+  - day: Mark 6
+  - day: Mark 7
+  - day: Mark 8, Psalm 97
+  - day: Mark 9
+  - day: Mark 10
+  - day: Lord's Day
+  - day: Mark 11
+  - day: Mark 12
+  - day: Mark 13
+  - day: Mark 14
+  - day: Mark 15
+  - day: Mark 16
+  - day: Lord's Day
+  - day: Proverbs 30
+  - day: Romans 1
+  - day: Romans 2
+  - day: Romans 3
+  - day: Romans 4
+  - day: Romans 5
+  - day: Lord's Day
+  - day: Romans 6
+  - day: Romans 7
+  - day: Romans 8
+  - day: Romans 9
+  - day: Romans 10
+  - day: Romans 11
+  - day: Lord's Day
+  - day: Romans 12, Romans 13
+  - day: Romans 14
+  - day: Romans 15
+  - day: Romans 16, Psalm 96
+  - day: Proverbs 31
+  - day: Psalm 78
+---
