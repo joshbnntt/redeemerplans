@@ -54,8 +54,10 @@
 	const streak = $derived(plan ? currentStreak(plan, read, today) : 0);
 	const best = $derived(plan ? bestStreak(plan, read, today) : 0);
 	const todayN = $derived(plan?.schedule.find((d) => d.date === today)?.n ?? Infinity);
-	const books = $derived(plan ? bookProgress(plan, read).filter((b) => b.firstDay <= todayN) : []);
-	const chapters = $derived(books.reduce((n, b) => n + b.done, 0));
+	const allBooks = $derived(plan ? bookProgress(plan, read) : []);
+	// So far: only the books the plan has reached. Whole plan: every book in it.
+	const books = $derived(prefs.progressView === 'whole' ? allBooks : allBooks.filter((b) => b.firstDay <= todayN));
+	const chapters = $derived(allBooks.reduce((n, b) => n + b.done, 0));
 	const readThisYear = $derived([...dates].filter((d) => d.startsWith(String(year))).length);
 
 	const cellClass = (date: string | null) => {
@@ -125,7 +127,7 @@
 
 	{#if books.length}
 		<section class="card">
-			<h2>Books in this plan so far</h2>
+			<h2>{prefs.progressView === 'whole' ? 'Books in this whole plan' : 'Books in this plan so far'}</h2>
 			<ul class="books">
 				{#each books as b (b.name)}
 					<li>
